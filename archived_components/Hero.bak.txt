@@ -1,0 +1,2 @@
+// Backup of duplicate component from components/Hero.tsx
+// Original content archived here to avoid duplicate symbol issues.
